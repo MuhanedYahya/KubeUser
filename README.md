@@ -6,6 +6,7 @@
 [![Tests](https://github.com/openkube-hub/KubeUser/actions/workflows/test.yml/badge.svg)](https://github.com/openkube-hub/KubeUser/actions/workflows/test.yml)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/openkube-hub/KubeUser)](./go.mod)
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/kubeuser)](https://artifacthub.io/packages/search?repo=kubeuser)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FMuhanedYahya%2FKubeUser.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FMuhanedYahya%2FKubeUser?ref=badge_shield)
 
 KubeUser is a Kubernetes-native way to manage users, certificates, RBAC, and kubeconfigs declaratively — without running an external identity provider.
 
@@ -381,3 +382,7 @@ code style, commit format, testing, and PR checklist.
 ---
 
 If you find KubeUser useful, please consider giving it a ⭐ on GitHub!
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FMuhanedYahya%2FKubeUser.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FMuhanedYahya%2FKubeUser?ref=badge_large)
